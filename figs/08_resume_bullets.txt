@@ -1,0 +1,3 @@
+• Built a baseline credit-risk model on a 30k-row public dataset; cleaned & explored data, trained Logistic Regression and Random Forest; achieved ROC-AUC 0.759 (RF 0.760); produced ROC and feature-importance visuals. Tools: Python (pandas, scikit-learn), matplotlib, Jupyter.
+
+• Translated model outputs into actions: recommended a top-decile screening threshold (precision 67.0%, recall 30.3%) to prioritize early reminders; identified key risk/protective drivers from coefficients and RF importances.

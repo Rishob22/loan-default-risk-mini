@@ -1,0 +1,5 @@
+- Base default rate: 22.1% on 30,000 customers.
+- Baseline performance: Logistic AUC 0.759; Random Forest AUC 0.760 (similar).
+- Operational cut @ top 10% risk: precision 67.0%, recall 30.3% (flags 600 of 6000 test customers).
+- Likely risk drivers: PAY_3_6, PAY_0_3, PAY_0_2 ↑ default odds; protective: PAY_0_0, PAY_0_-2, PAY_4_5 ↓ default odds.
+- Recommendation: pilot top-decile flagging for early reminders; tune threshold by cost/benefit and capacity.
